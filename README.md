@@ -16,10 +16,11 @@ Aspiring penetration tester building hands-on offensive skills in reconnaissance
 | 4 | Penetration Testing Foundations | [Cyber Kill Chain](./01-Penetration-Testing-Foundations/Cyber-Kill-Chain.md) | Done | Lockheed Martin's 7 attack stages, attacker techniques per stage (OSINT, macros, phishing, LOLBins, DGA, Fast Flux) and matching defences |
 | 5 | Penetration Testing Foundations | [Penetration Testing Frameworks](./01-Penetration-Testing-Foundations/Penetration-Testing-Frameworks.md) | Done | OSSTMM, OWASP WSTG, NIST SP 800-115, PTES, ISSAF, MITRE ATT&CK mapping, specialised frameworks (MASTG, PCI DSS, CSA CCM, CBEST) and framework selection |
 | 6 | Network Reconnaissance | [Passive Reconnaissance](./02-Network-Reconnaissance/Passive-Reconnaissance.md) | Done | WHOIS and RDAP, DNS records with dig/nslookup, subdomain discovery via DNSDumpster and crt.sh (CT logs), Shodan filters |
+| 7 | Network Reconnaissance | [Active Reconnaissance](./02-Network-Reconnaissance/Active-Reconnaissance.md) | Done | Browser DevTools, ping and TTL-based OS guessing, traceroute/mtr path mapping, banner grabbing with telnet and netcat, nc listeners |
 
 ## Tools
 
-Nmap, Gobuster, cURL, Firefox DevTools, Netcat, Searchsploit, Metasploit, SSH, whois, RDAP, dig, nslookup, jq, DNSDumpster, crt.sh, Shodan
+Nmap, Gobuster, cURL, Firefox DevTools, Netcat, Searchsploit, Metasploit, SSH, whois, RDAP, dig, nslookup, jq, DNSDumpster, crt.sh, Shodan, ping, traceroute, mtr, telnet, OpenSSL, Wappalyzer
 
 ## Related
 
