@@ -13,6 +13,7 @@ Aspiring penetration tester building hands-on offensive skills in reconnaissance
 | 1 | Penetration Testing Foundations | [Guided Pentest: Web](./01-Penetration-Testing-Foundations/Guided-Pentest-Web.md) | Done | Recon, IDOR, weak password reset, upload filter bypass, web shell to reverse shell |
 | 2 | Penetration Testing Foundations | [Guided Pentest: Infrastructure](./01-Penetration-Testing-Foundations/Guided-Pentest-Infrastructure.md) | Done | Nmap, Searchsploit, UnrealIRCd backdoor (CVE-2010-2075) via Metasploit, plaintext root password to SSH |
 | 3 | Penetration Testing Foundations | [Dive Into Pentesting](./01-Penetration-Testing-Foundations/Dive-Into-Pentesting.md) | Done | Pentest vs malicious hacking, web and network focus areas, Vulnerability x Threat = Risk, root causes, mindset, ethics |
+| 4 | Penetration Testing Foundations | [Cyber Kill Chain](./01-Penetration-Testing-Foundations/Cyber-Kill-Chain.md) | Done | Lockheed Martin's 7 attack stages, attacker techniques per stage (OSINT, macros, phishing, LOLBins, DGA, Fast Flux) and matching defences |
 
 ## Tools
 
