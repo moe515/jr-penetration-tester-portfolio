@@ -18,10 +18,11 @@ Aspiring penetration tester building hands-on offensive skills in reconnaissance
 | 6 | Network Reconnaissance | [Passive Reconnaissance](./02-Network-Reconnaissance/Passive-Reconnaissance.md) | Done | WHOIS and RDAP, DNS records with dig/nslookup, subdomain discovery via DNSDumpster and crt.sh (CT logs), Shodan filters |
 | 7 | Network Reconnaissance | [Active Reconnaissance](./02-Network-Reconnaissance/Active-Reconnaissance.md) | Done | Browser DevTools, ping and TTL-based OS guessing, traceroute/mtr path mapping, banner grabbing with telnet and netcat, nc listeners |
 | 8 | Network Reconnaissance | [Protocols and Servers](./02-Network-Reconnaissance/Protocols-and-Servers.md) | Done | Manual Telnet, HTTP, FTP, SMTP, POP3, and IMAP sessions over telnet, FTP control vs data channels, banner grabbing and fingerprinting, email spoofing, cleartext credentials |
+| 9 | Network Reconnaissance | [Protocols and Servers 2](./02-Network-Reconnaissance/Protocols-and-Servers-2.md) | Done | CIA vs DAD, sniffing with tcpdump/Wireshark, MITM techniques and HSTS/CT defences, TLS versions and handshake, implicit TLS vs STARTTLS, SSH/SCP, Hydra against IMAP and false positives |
 
 ## Tools
 
-Nmap, Gobuster, cURL, Firefox DevTools, Netcat, Searchsploit, Metasploit, SSH, whois, RDAP, dig, nslookup, jq, DNSDumpster, crt.sh, Shodan, ping, traceroute, mtr, telnet, OpenSSL, Wappalyzer, ftp
+Nmap, Gobuster, cURL, Firefox DevTools, Netcat, Searchsploit, Metasploit, SSH, whois, RDAP, dig, nslookup, jq, DNSDumpster, crt.sh, Shodan, ping, traceroute, mtr, telnet, OpenSSL, Wappalyzer, ftp, tcpdump, Wireshark, scp, Hydra
 
 ## Related
 
